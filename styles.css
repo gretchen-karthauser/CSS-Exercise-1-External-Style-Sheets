@@ -1,0 +1,51 @@
+html {
+    background-color: rgb(255, 250, 158);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(207, 117, 0);
+}
+
+.page-title {
+    font-size: 32px;
+    color: blueviolet;
+    background-color: rgb(182, 144, 217);
+    border-width: 5px;
+    border-style: dotted;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.home-title {
+    background-color: rgb(234, 175, 234);
+    color: magenta;
+    border-width: 5px;
+    border-style: dotted;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.global-nav {
+    background-color: rgb(166, 217, 166);
+    color: green;
+    border-width: 5px;
+    border-style: dotted;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.list {
+    background-color: rgb(127, 152, 206);
+    color: rgb(0, 81, 255);
+    border-width: 5px;
+    border-style: dotted;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.list-2 {
+    background-color: rgb(231, 196, 151);
+    color: rgb(207, 117, 0);
+    border-width: 5px;
+    border-style: dotted;
+    border-radius: 10px;
+    padding: 10px;
+}
